@@ -1,12 +1,15 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Engineering Portfolio | Xinying</title>
 
     <style>
+
         * {
             margin: 0;
             padding: 0;
@@ -21,6 +24,8 @@
             line-height: 1.7;
         }
 
+        /* NAVIGATION BAR */
+
         header {
             background: #f6c9d8;
             color: #5a4450;
@@ -31,7 +36,7 @@
             position: sticky;
             top: 0;
             z-index: 100;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
         }
 
         .logo {
@@ -45,25 +50,42 @@
             text-decoration: none;
             margin-left: 20px;
             font-size: 14px;
-            transition: 0.3s;
             font-weight: 600;
+            transition: 0.3s;
         }
 
         nav a:hover {
             color: #d96f98;
         }
 
+        /* HOMEPAGE */
+
         .hero {
-            background: linear-gradient(120deg, #f8d7e2, #fceef3);
+            background: linear-gradient(
+                120deg,
+                #f8d7e2,
+                #fff0f5
+            );
             color: #5a4450;
-            padding: 120px 8%;
-            min-height: 470px;
+            padding: 90px 8%;
+            min-height: 520px;
             display: flex;
             align-items: center;
         }
 
+        .hero-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+            width: 100%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
         .hero-content {
-            max-width: 750px;
+            max-width: 650px;
+            flex: 1;
         }
 
         .hero h2 {
@@ -72,7 +94,7 @@
         }
 
         .hero h1 {
-            font-size: 48px;
+            font-size: 46px;
             line-height: 1.2;
             margin: 15px 0;
         }
@@ -82,6 +104,26 @@
             margin: 20px 0;
             font-size: 17px;
         }
+
+        /* PROFILE PICTURE */
+
+        .profile-container {
+            flex-shrink: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        .profile-photo {
+            width: 280px;
+            height: 340px;
+            object-fit: cover;
+            border-radius: 20px;
+            border: 7px solid white;
+            box-shadow: 0 10px 30px rgba(180,100,130,0.2);
+            background: white;
+        }
+
+        /* BUTTON */
 
         .button {
             display: inline-block;
@@ -100,6 +142,8 @@
             transform: translateY(-3px);
         }
 
+        /* GENERAL SECTIONS */
+
         section {
             padding: 75px 8%;
         }
@@ -113,6 +157,8 @@
         .about {
             background: white;
         }
+
+        /* SKILLS */
 
         .skills {
             display: flex;
@@ -134,9 +180,14 @@
             color: white;
         }
 
+        /* PROJECTS */
+
         .projects {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            grid-template-columns: repeat(
+                auto-fit,
+                minmax(260px, 1fr)
+            );
             gap: 25px;
         }
 
@@ -146,12 +197,12 @@
             border-radius: 12px;
             border: 1px solid #f3d7e2;
             transition: 0.3s;
-            box-shadow: 0 4px 12px rgba(232, 154, 182, 0.12);
+            box-shadow: 0 4px 12px rgba(232,154,182,0.12);
         }
 
         .project-card:hover {
             transform: translateY(-6px);
-            box-shadow: 0 8px 25px rgba(232, 154, 182, 0.22);
+            box-shadow: 0 8px 25px rgba(232,154,182,0.22);
         }
 
         .project-image {
@@ -186,6 +237,8 @@
             margin-right: 5px;
         }
 
+        /* EXPERIENCE */
+
         .experience {
             background: white;
         }
@@ -200,6 +253,8 @@
             color: #a84f77;
             margin-bottom: 5px;
         }
+
+        /* CONTACT */
 
         .contact {
             text-align: center;
@@ -216,6 +271,8 @@
             font-weight: 600;
         }
 
+        /* FOOTER */
+
         footer {
             background: #f6c9d8;
             color: #5a4450;
@@ -225,7 +282,10 @@
             font-weight: 600;
         }
 
+        /* MOBILE RESPONSIVE */
+
         @media (max-width: 700px) {
+
             header {
                 flex-direction: column;
                 gap: 12px;
@@ -243,24 +303,42 @@
             }
 
             .hero {
-                padding: 80px 8%;
+                padding: 65px 7%;
+            }
+
+            .hero-container {
+                flex-direction: column-reverse;
+                text-align: center;
+                gap: 30px;
             }
 
             .hero h1 {
                 font-size: 35px;
             }
 
+            .profile-photo {
+                width: 220px;
+                height: 260px;
+            }
+
             section {
                 padding: 55px 7%;
             }
         }
+
     </style>
+
 </head>
 
 <body>
 
+    <!-- NAVIGATION BAR -->
+
     <header>
-        <div class="logo">MY PORTFOLIO</div>
+
+        <div class="logo">
+            MY PORTFOLIO
+        </div>
 
         <nav>
             <a href="#home">Home</a>
@@ -270,46 +348,89 @@
             <a href="#experience">Experience</a>
             <a href="#contact">Contact</a>
         </nav>
+
     </header>
 
+
+    <!-- HOME SECTION -->
+
     <section class="hero" id="home">
-        <div class="hero-content">
-            <h2>Hello, Welcome to My Portfolio</h2>
 
-            <h1>I'm an Electrical Engineering Student.</h1>
+        <div class="hero-container">
 
-            <p>
-                I am passionate about electrical engineering,
-                electronics, embedded systems and technology.
-                Explore my engineering projects, technical
-                skills and experiences.
-            </p>
+            <div class="hero-content">
 
-            <a href="#projects" class="button">Explore My Projects</a>
+                <h2>Hello, Welcome to My Portfolio</h2>
+
+                <h1>
+                    I'm an Electrical Engineering Student.
+                </h1>
+
+                <p>
+                    I am passionate about electrical engineering,
+                    electronics, embedded systems and technology.
+                    Explore my engineering projects, technical
+                    skills and experiences.
+                </p>
+
+                <a href="#projects" class="button">
+                    Explore My Projects
+                </a>
+
+            </div>
+
+            <div class="profile-container">
+
+                <img
+                    src="passport%20pic%20.jpg"
+                    alt="My Profile Picture"
+                    class="profile-photo"
+                >
+
+            </div>
+
         </div>
+
     </section>
 
+
+    <!-- ABOUT ME -->
+
     <section class="about" id="about">
-        <h2 class="section-title">About Me</h2>
+
+        <h2 class="section-title">
+            About Me
+        </h2>
 
         <p>
             I am an Electrical Engineering student at
             Universiti Teknologi Malaysia (UTM).
+
             I have an interest in electronics,
             microcontrollers and engineering applications.
+
             Through academic projects and practical activities,
             I have gained experience in using STM32, Arduino,
             MATLAB and other engineering tools.
+
             I am eager to improve my technical skills,
             gain practical experience and contribute
             to real-world engineering projects.
         </p>
+
     </section>
 
+
+    <!-- TECHNICAL SKILLS -->
+
     <section id="skills">
-        <h2 class="section-title">Technical Skills</h2>
+
+        <h2 class="section-title">
+            Technical Skills
+        </h2>
 
         <div class="skills">
+
             <span class="skill">STM32</span>
             <span class="skill">Arduino</span>
             <span class="skill">MATLAB</span>
@@ -318,22 +439,36 @@
             <span class="skill">Microsoft Office</span>
             <span class="skill">Embedded Systems</span>
             <span class="skill">Circuit Design</span>
+
         </div>
+
     </section>
 
+
+    <!-- ENGINEERING PROJECTS -->
+
     <section class="about" id="projects">
-        <h2 class="section-title">My Engineering Projects</h2>
+
+        <h2 class="section-title">
+            My Engineering Projects
+        </h2>
 
         <div class="projects">
 
+
+            <!-- PROJECT 1: SMART PARKING -->
+
             <div class="project-card">
+
                 <img
                     src="carpark-system.png"
-                    alt="My Smart Parking System project"
+                    alt="Smart Parking System"
                     class="project-image"
                 >
 
-                <h3>01. Smart Parking System</h3>
+                <h3>
+                    01. Smart Parking System
+                </h3>
 
                 <p>
                     Developed a smart car park monitoring
@@ -346,10 +481,17 @@
                 <span class="project-tag">STM32</span>
                 <span class="project-tag">Sensors</span>
                 <span class="project-tag">7-Segment Display</span>
+
             </div>
 
+
+            <!-- PROJECT 2: SMART HOME -->
+
             <div class="project-card">
-                <h3>02. Smart Home System</h3>
+
+                <h3>
+                    02. Smart Home System
+                </h3>
 
                 <p>
                     Developed an automatic home control system
@@ -362,16 +504,23 @@
                 <span class="project-tag">STM32</span>
                 <span class="project-tag">Automation</span>
                 <span class="project-tag">Sensors</span>
+
             </div>
 
+
+            <!-- PROJECT 3: TRAFFIC LIGHT -->
+
             <div class="project-card">
+
                 <img
-                    src="traffic light system.png"
-                    alt="My Traffic Light System project"
+                    src="traffic%20light%20system.png"
+                    alt="Arduino Traffic Light System"
                     class="project-image"
                 >
 
-                <h3>03. Traffic Light System</h3>
+                <h3>
+                    03. Traffic Light System
+                </h3>
 
                 <p>
                     Designed an Arduino-based traffic light
@@ -384,10 +533,17 @@
                 <span class="project-tag">Arduino</span>
                 <span class="project-tag">LED</span>
                 <span class="project-tag">Control System</span>
+
             </div>
 
+
+            <!-- PROJECT 4: MATLAB -->
+
             <div class="project-card">
-                <h3>04. MATLAB & Simulink</h3>
+
+                <h3>
+                    04. MATLAB & Simulink
+                </h3>
 
                 <p>
                     Worked on engineering simulations and
@@ -398,41 +554,82 @@
                 <span class="project-tag">MATLAB</span>
                 <span class="project-tag">Simulink</span>
                 <span class="project-tag">Simulation</span>
+
             </div>
 
         </div>
+
     </section>
 
+
+    <!-- EDUCATION AND EXPERIENCE -->
+
     <section class="experience" id="experience">
-        <h2 class="section-title">Education & Experience</h2>
+
+        <h2 class="section-title">
+            Education & Experience
+        </h2>
+
 
         <div class="experience-item">
-            <h3>Education</h3>
-            <p>Universiti Teknologi Malaysia (UTM)</p>
-            <p>Bachelor's Degree in Electrical Engineering</p>
+
+            <h3>
+                Education
+            </h3>
+
+            <p>
+                Universiti Teknologi Malaysia (UTM)
+            </p>
+
+            <p>
+                Bachelor's Degree in Electrical Engineering
+            </p>
+
         </div>
 
+
         <div class="experience-item">
-            <h3>Administrative Assistant</h3>
-            <p>U NET</p>
+
+            <h3>
+                Administrative Assistant
+            </h3>
+
+            <p>
+                U NET
+            </p>
+
             <p>
                 Gained experience in administrative tasks,
                 communication and daily office operations.
             </p>
+
         </div>
 
+
         <div class="experience-item">
-            <h3>IEEE Student Club</h3>
+
+            <h3>
+                IEEE Student Club
+            </h3>
+
             <p>
                 Participated in club activities and speeches.
                 Responsible for identifying and approaching
                 potential sponsors for club activities.
             </p>
+
         </div>
+
     </section>
 
+
+    <!-- CONTACT -->
+
     <section class="contact" id="contact">
-        <h2 class="section-title">Let's Connect</h2>
+
+        <h2 class="section-title">
+            Let's Connect
+        </h2>
 
         <p>
             I am interested in learning opportunities
@@ -446,14 +643,27 @@
             </a>
         </p>
 
-        <a href="mailto:chewxinying05@gmail.com" class="button">
+        <a
+            href="mailto:chewxinying05@gmail.com"
+            class="button"
+        >
             Contact Me
         </a>
+
     </section>
 
+
+    <!-- FOOTER -->
+
     <footer>
-        <p>© 2026 My Engineering Portfolio. All Rights Reserved.</p>
+
+        <p>
+            © 2026 My Engineering Portfolio.
+            All Rights Reserved.
+        </p>
+
     </footer>
 
 </body>
+
 </html>
